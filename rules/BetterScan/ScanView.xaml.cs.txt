@@ -3,3 +3,4 @@
 @TARGET=./ScanView.xaml.cs
 
 (No Folder Selected)=(未选择文件夹)
+"Scan in progress. This may take a while."="扫描中，请耐心等候。"

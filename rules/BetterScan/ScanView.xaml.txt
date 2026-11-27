@@ -5,8 +5,11 @@
 Select Folder=选择文件夹
 "Scan"="扫描"
 "Add Selected"="添加已选择的游戏"
+"Select All"="全选"
 "Folder Path:"="文件夹路径:"
 "Scan Result"="扫描结果"
 "Icon"="图标"
 "File Path"="文件路径"
 "Select All"="全选"
+"Early stop"="早停"
+Skip subfolders if targets are found in a folder.=如果已在文件夹内找到目标，则跳过子文件夹。
